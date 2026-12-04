@@ -1,0 +1,213 @@
+{
+  "schema": 1,
+  "channel": "test",
+  "version": "1.0",
+  "build": 26,
+  "revision": 0,
+  "published": "2026-12-04T12:00:00Z",
+  "releasePage": "https://github.com/SmarterHumans-ai/SmarterHumans-releases/releases/tag/1.0.26",
+  "changelog": "https://changelog.smarterhumans.ai/",
+  "commit": "d398378d51ae182c9386193bd3a05bb2c423db28",
+  "requiredBelowBuild": 0,
+  "notes": [
+    {
+      "category": "added",
+      "title": "Automatic backup",
+      "detail": "the app backs up on its own to a folder, Google Drive, Dropbox or OneDrive, and keeps the newest backups."
+    },
+    {
+      "category": "added",
+      "title": "Back up to iCloud Drive",
+      "platforms": [
+        "macos",
+        "ios"
+      ]
+    },
+    {
+      "category": "added",
+      "title": "Backup & Restore",
+      "detail": "save a backup file and restore it on any of your devices; restoring only adds what is missing and never deletes."
+    },
+    {
+      "category": "added",
+      "title": "A new home for the Lab",
+      "detail": "topics, instant board search, sub-boards in a tree and a Recently Visited row."
+    },
+    {
+      "category": "added",
+      "title": "Get started plays short clips",
+      "detail": "each task shows how it is done.",
+      "platforms": [
+        "windows",
+        "android"
+      ]
+    },
+    {
+      "category": "added",
+      "title": "Make flashcards from a note's text",
+      "detail": "select text and tap the lightbulb.",
+      "platforms": [
+        "windows",
+        "android"
+      ]
+    },
+    {
+      "category": "improved",
+      "title": "The Lab prepares your library only when you turn it on",
+      "detail": "an import never starts it, and preparing shows what got ready and asks before you cancel."
+    },
+    {
+      "category": "improved",
+      "title": "Lab Settings in a new layout",
+      "detail": "colours, text sizes and connection styles follow the design."
+    },
+    {
+      "category": "improved",
+      "title": "Notifications Settings in a new layout"
+    },
+    {
+      "category": "improved",
+      "title": "Big web libraries import smoothly",
+      "detail": "the import checks free space first, keeps the device awake and resumes after a dropped connection."
+    },
+    {
+      "category": "improved",
+      "title": "Library opens in seconds with thousands of documents",
+      "platforms": [
+        "macos"
+      ]
+    },
+    {
+      "category": "improved",
+      "title": "Sharper snips",
+      "detail": "a snip is captured at a higher resolution."
+    },
+    {
+      "category": "improved",
+      "title": "Zooming a PDF keeps the page in view",
+      "detail": "no blank page while it sharpens."
+    },
+    {
+      "category": "improved",
+      "title": "Side panels no longer cover the PDF page",
+      "detail": "the page makes room for thumbnails, comments and the Flashcards or Note panel.",
+      "platforms": [
+        "macos",
+        "ios",
+        "windows"
+      ]
+    },
+    {
+      "category": "improved",
+      "title": "Dragging a snip frame scrolls the document",
+      "detail": "move it past the edge and the page follows."
+    },
+    {
+      "category": "improved",
+      "title": "Processed documents show in every Library view",
+      "detail": "with a Processed label."
+    },
+    {
+      "category": "improved",
+      "title": "Library search shows the match in every result"
+    },
+    {
+      "category": "improved",
+      "title": "Shift-click selects a range in Manage Tags"
+    },
+    {
+      "category": "improved",
+      "title": "Search All Notes filters stay open while you tick them",
+      "platforms": [
+        "macos",
+        "windows"
+      ]
+    },
+    {
+      "category": "improved",
+      "title": "A topic or board cannot take a name already in use"
+    },
+    {
+      "category": "improved",
+      "title": "Redaction pictures reach your other devices sooner"
+    },
+    {
+      "category": "improved",
+      "title": "A document whose file is on another device keeps the reader's toolbar"
+    },
+    {
+      "category": "improved",
+      "title": "The streak flame and pearl lose their glow"
+    },
+    {
+      "category": "improved",
+      "title": "A much smaller Android app",
+      "detail": "about a third of the previous download.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "category": "improved",
+      "title": "Local network access says why it is off",
+      "detail": "and what to change.",
+      "platforms": [
+        "windows"
+      ]
+    },
+    {
+      "category": "fixed",
+      "title": "Web sign-in no longer hangs on \"Connecting…\"",
+      "platforms": [
+        "windows",
+        "android"
+      ]
+    },
+    {
+      "category": "fixed",
+      "title": "An answer on a card's reverse side imports onto the reverse side"
+    },
+    {
+      "category": "fixed",
+      "title": "Devices stop re-sending the same changes after a web import"
+    },
+    {
+      "category": "fixed",
+      "title": "A web import on Android reaches your other devices right away",
+      "platforms": [
+        "android"
+      ]
+    }
+  ],
+  "platforms": {
+    "windows-x64": {
+      "url": "https://github.com/SmarterHumans-ai/SmarterHumans-releases/releases/download/1.0.26/SmarterHumans-Setup-1.0.26-x64.exe",
+      "size": 351276136,
+      "sha256": "645fa0ef08d77d165806b8ebc3ccfe8fe2ecb00d8fcc03edf7dbf420c94c18c9",
+      "minOs": "10.0.17763"
+    },
+    "windows-x64-velopack": {
+      "url": "https://github.com/SmarterHumans-ai/SmarterHumans-releases/releases/download/1.0.26/SmarterHumansApp-1.26.0-full.nupkg",
+      "size": 349588933,
+      "sha256": "5e5a34b31681da1f447400cc0a10a3289118c40277fc16e16e862c82d5901a69",
+      "sha1": "02c5ba7be4f9649f484576e564e253e18afcb618",
+      "minOs": "10.0.17763",
+      "packageId": "SmarterHumansApp",
+      "packageVersion": "1.26.0",
+      "delta": {
+        "url": "https://github.com/SmarterHumans-ai/SmarterHumans-releases/releases/download/1.0.26/SmarterHumansApp-1.26.0-delta.nupkg",
+        "size": 67749682,
+        "sha256": "1dc351b0aabd76a05c8d0717fa331857a78569b68aee5d706c2be34d78ae576a",
+        "sha1": "291e18c51e28ba8f2e7cdecf2cc31b66718f6f68",
+        "baseVersion": "1.25.0"
+      }
+    },
+    "android": {
+      "url": "https://github.com/SmarterHumans-ai/SmarterHumans-releases/releases/download/1.0.26/SmarterHumans-1.0.26.apk",
+      "size": 316829956,
+      "sha256": "3d241945ff0578457fefdfe15081acb1c7d011c242beb17eeb88c3e8f12e5a0c",
+      "minOs": "30",
+      "packageId": "com.smarterhumans.cards.swiftcore.debug"
+    }
+  }
+}

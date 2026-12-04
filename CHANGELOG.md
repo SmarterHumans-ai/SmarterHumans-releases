@@ -27,6 +27,53 @@ How it is written:
 
 ## Unreleased
 
+## 1.0 (26) — 2026-12-04
+<!-- built-from: d398378d51ae182c9386193bd3a05bb2c423db28 -->
+
+### Added
+
+- **Automatic backup** — the app backs up on its own to a folder, Google Drive, Dropbox or OneDrive,
+  and keeps the newest backups.
+- **Back up to iCloud Drive** [macOS, iOS]
+- **Backup & Restore** — save a backup file and restore it on any of your devices; restoring only
+  adds what is missing and never deletes.
+- **A new home for the Lab** — topics, instant board search, sub-boards in a tree and a Recently
+  Visited row.
+- **Get started plays short clips** — each task shows how it is done. [Windows, Android]
+- **Make flashcards from a note's text** — select text and tap the lightbulb. [Windows, Android]
+
+### Improved
+
+- **The Lab prepares your library only when you turn it on** — an import never starts it, and
+  preparing shows what got ready and asks before you cancel.
+- **Lab Settings in a new layout** — colours, text sizes and connection styles follow the design.
+- **Notifications Settings in a new layout**
+- **Big web libraries import smoothly** — the import checks free space first, keeps the device awake
+  and resumes after a dropped connection.
+- **Library opens in seconds with thousands of documents** [macOS]
+- **Sharper snips** — a snip is captured at a higher resolution.
+- **Zooming a PDF keeps the page in view** — no blank page while it sharpens.
+- **Side panels no longer cover the PDF page** — the page makes room for thumbnails, comments and
+  the Flashcards or Note panel. [macOS, iOS, Windows]
+- **Dragging a snip frame scrolls the document** — move it past the edge and the page follows.
+- **Processed documents show in every Library view** — with a Processed label.
+- **Library search shows the match in every result**
+- **Shift-click selects a range in Manage Tags**
+- **Search All Notes filters stay open while you tick them** [macOS, Windows]
+- **A topic or board cannot take a name already in use**
+- **Redaction pictures reach your other devices sooner**
+- **A document whose file is on another device keeps the reader's toolbar**
+- **The streak flame and pearl lose their glow**
+- **A much smaller Android app** — about a third of the previous download. [Android]
+- **Local network access says why it is off** — and what to change. [Windows]
+
+### Fixed
+
+- **Web sign-in no longer hangs on "Connecting…"** [Windows, Android]
+- **An answer on a card's reverse side imports onto the reverse side**
+- **Devices stop re-sending the same changes after a web import**
+- **A web import on Android reaches your other devices right away** [Android]
+
 ## 1.0 (25) — 2026-11-27
 <!-- built-from: 0db387dc23b6cc3267c66cf1acf882c5194a93e6 -->
 
