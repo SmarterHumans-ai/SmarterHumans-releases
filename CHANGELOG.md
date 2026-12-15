@@ -27,6 +27,81 @@ How it is written:
 
 ## Unreleased
 
+## 1.0 (27) — 2026-12-15
+<!-- built-from: 9d97e478904c00136ea103681c0553aa6301372a -->
+
+### Added
+
+- **Sections on Lab boards** — drag a section by its label, resize it, paint it in a card colour and
+  draw lines from it.
+- **Work on several Lab cards at once** — select cards to add a section, change their colour, tidy
+  them up, copy or remove them.
+- **Resize Lab cards** — drag an edge on a computer, or use the card menu on a phone or tablet.
+- **Style Lab lines** — pick a line's colour, type, thickness and arrowheads from its toolbar, or
+  apply one style to every line.
+- **Renumber selected redaction marks** — type a number and the other marks renumber around it.
+- **Hide a redaction card's title in practice** — a switch on each card.
+- **Back up your app settings** — a backup carries appearance, language, AI and notification
+  settings, and restoring asks whether to apply them.
+- **Keep English terms** — a new AI setting, on by default: English technical terms stay in English
+  in cards and summaries in other languages.
+- **Choose when AI makes cards** — Auto card generation in AI Settings is off by default, so cards
+  are made only when you press Generate.
+- **Cancel a restore** — stop a restore while it runs; what is already restored stays.
+- **Settings → Onboarding shows your tour progress** — for each section, with Reset All Tours.
+
+### Improved
+
+- **AI asks more kinds of questions** — fewer "what is" definitions, more situations to think
+  through.
+- **Generate More skips cards you already have** — a close rewording is marked Possible duplicate,
+  and "No new cards" says when nothing new came.
+- **AI Redact hides labels the text reader missed** — and says when there was nothing left to hide.
+- **Library stays quick with thousands of documents** — ticking, Select all and turning pages no
+  longer freeze.
+- **Lab boards move smoothly** — dragging, panning and zooming redraw only what changed.
+- **Search on a Lab board highlights matches** — Return steps to the next one.
+- **Lab search puts the best matches first**
+- **Sharper snip cards** — every way of making a snip card gives the same sharp picture, web pages
+  included.
+- **The snip menu stays on screen** — clear of the page navigator.
+- **Rating buttons show the exact number of days** — "in 45 days" instead of "in 1 month".
+- **Due for practice follows the badge** — due cards come first, snoozed cards last.
+- **Every tag shows in the Whitelist and Exam pickers** — the list scrolls.
+- **Reset All Data also signs you out** — it disconnects the web account and leaves the sync circle.
+- **Backups are encrypted** — the files in your backup folder or cloud can be read only by the app.
+- **The restore list says which device made each backup**
+- **Restore checks the whole backup before it starts** — a damaged file is refused and nothing is
+  half-restored; damaged documents are left out and counted.
+- **A full disk is reported as a full disk** — the app says how much space to free.
+- **Redaction pictures stay small enough to sync** — a card says when a picture is too large to
+  arrive.
+- **Processed marks come over from the web**
+- **Practice settings change only when you change them on the web** — the import summary names each
+  one it changed.
+- **A web import keeps the schedule of cards you answered in the app**
+- **The import says what it really does** — files and tags you delete on the web stay; flashcards
+  and notes you delete there move to Archived.
+- **View Source on a clipped page signs the Web Clipper in** — your clips show on the page.
+- **The "Cards are due" notification is gone** — the daily reminder still says how many cards are
+  waiting.
+- **Get Started button in the header on iPhone and in the sidebar on iPad** [iOS]
+- **Get Started remembers your progress** [Windows, Android]
+- **Imported PDFs keep their file name** [macOS, iOS]
+- **Switching between light and dark no longer flickers** [Windows]
+- **Search lists and Notes stay quick with many notes** [Windows]
+
+### Fixed
+
+- **A redaction card keeps its picture after a long edit** — no more "Image Not Found".
+- **Web redactions with large pictures import as redactions**
+- **A web note linked to a deleted document no longer stops the import**
+- **Double-clicking a word in the Response field selects it**
+- **Restore from File works on iPhone and iPad** [iOS]
+- **"Files missing" Details shows the whole list** [Windows, Android]
+- **A long practice question scrolls to its end** [Android]
+- **The PDF reader opens on tablets with an older Android System WebView** [Android]
+
 ## 1.0 (26) — 2026-12-04
 <!-- built-from: d398378d51ae182c9386193bd3a05bb2c423db28 -->
 

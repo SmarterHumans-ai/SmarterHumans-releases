@@ -4,7 +4,7 @@ Download pages for the SmarterHumans study app. This repository holds only the i
 changelog and the update channel files; the source code is private.
 
 <!-- latest:begin -->
-**Latest test build: SmarterHumans 1.0 (26) (2026-12-04).** [Windows](https://github.com/SmarterHumans-ai/SmarterHumans-releases/releases/download/1.0.26/SmarterHumans-Setup-1.0.26-x64.exe) · [Android](https://github.com/SmarterHumans-ai/SmarterHumans-releases/releases/download/1.0.26/SmarterHumans-1.0.26.apk) · [Release notes](https://github.com/SmarterHumans-ai/SmarterHumans-releases/releases/tag/1.0.26) · [What's new](https://changelog.smarterhumans.ai/)
+**Latest test build: SmarterHumans 1.0 (27) (2026-12-15).** [Windows](https://github.com/SmarterHumans-ai/SmarterHumans-releases/releases/download/1.0.27/SmarterHumans-Setup-1.0.27-x64.exe) · [Android](https://github.com/SmarterHumans-ai/SmarterHumans-releases/releases/download/1.0.27/SmarterHumans-1.0.27.apk) · [Release notes](https://github.com/SmarterHumans-ai/SmarterHumans-releases/releases/tag/1.0.27) · [What's new](https://changelog.smarterhumans.ai/)
 <!-- latest:end -->
 
 All builds: [Releases](https://github.com/SmarterHumans-ai/SmarterHumans-releases/releases) ·

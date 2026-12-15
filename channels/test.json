@@ -2,162 +2,249 @@
   "schema": 1,
   "channel": "test",
   "version": "1.0",
-  "build": 26,
+  "build": 27,
   "revision": 0,
-  "published": "2026-12-04T12:00:00Z",
-  "releasePage": "https://github.com/SmarterHumans-ai/SmarterHumans-releases/releases/tag/1.0.26",
+  "published": "2026-12-15T12:00:00Z",
+  "releasePage": "https://github.com/SmarterHumans-ai/SmarterHumans-releases/releases/tag/1.0.27",
   "changelog": "https://changelog.smarterhumans.ai/",
-  "commit": "d398378d51ae182c9386193bd3a05bb2c423db28",
+  "commit": "9d97e478904c00136ea103681c0553aa6301372a",
   "requiredBelowBuild": 0,
   "notes": [
     {
       "category": "added",
-      "title": "Automatic backup",
-      "detail": "the app backs up on its own to a folder, Google Drive, Dropbox or OneDrive, and keeps the newest backups."
+      "title": "Sections on Lab boards",
+      "detail": "drag a section by its label, resize it, paint it in a card colour and draw lines from it."
     },
     {
       "category": "added",
-      "title": "Back up to iCloud Drive",
+      "title": "Work on several Lab cards at once",
+      "detail": "select cards to add a section, change their colour, tidy them up, copy or remove them."
+    },
+    {
+      "category": "added",
+      "title": "Resize Lab cards",
+      "detail": "drag an edge on a computer, or use the card menu on a phone or tablet."
+    },
+    {
+      "category": "added",
+      "title": "Style Lab lines",
+      "detail": "pick a line's colour, type, thickness and arrowheads from its toolbar, or apply one style to every line."
+    },
+    {
+      "category": "added",
+      "title": "Renumber selected redaction marks",
+      "detail": "type a number and the other marks renumber around it."
+    },
+    {
+      "category": "added",
+      "title": "Hide a redaction card's title in practice",
+      "detail": "a switch on each card."
+    },
+    {
+      "category": "added",
+      "title": "Back up your app settings",
+      "detail": "a backup carries appearance, language, AI and notification settings, and restoring asks whether to apply them."
+    },
+    {
+      "category": "added",
+      "title": "Keep English terms",
+      "detail": "a new AI setting, on by default: English technical terms stay in English in cards and summaries in other languages."
+    },
+    {
+      "category": "added",
+      "title": "Choose when AI makes cards",
+      "detail": "Auto card generation in AI Settings is off by default, so cards are made only when you press Generate."
+    },
+    {
+      "category": "added",
+      "title": "Cancel a restore",
+      "detail": "stop a restore while it runs; what is already restored stays."
+    },
+    {
+      "category": "added",
+      "title": "Settings → Onboarding shows your tour progress",
+      "detail": "for each section, with Reset All Tours."
+    },
+    {
+      "category": "improved",
+      "title": "AI asks more kinds of questions",
+      "detail": "fewer \"what is\" definitions, more situations to think through."
+    },
+    {
+      "category": "improved",
+      "title": "Generate More skips cards you already have",
+      "detail": "a close rewording is marked Possible duplicate, and \"No new cards\" says when nothing new came."
+    },
+    {
+      "category": "improved",
+      "title": "AI Redact hides labels the text reader missed",
+      "detail": "and says when there was nothing left to hide."
+    },
+    {
+      "category": "improved",
+      "title": "Library stays quick with thousands of documents",
+      "detail": "ticking, Select all and turning pages no longer freeze."
+    },
+    {
+      "category": "improved",
+      "title": "Lab boards move smoothly",
+      "detail": "dragging, panning and zooming redraw only what changed."
+    },
+    {
+      "category": "improved",
+      "title": "Search on a Lab board highlights matches",
+      "detail": "Return steps to the next one."
+    },
+    {
+      "category": "improved",
+      "title": "Lab search puts the best matches first"
+    },
+    {
+      "category": "improved",
+      "title": "Sharper snip cards",
+      "detail": "every way of making a snip card gives the same sharp picture, web pages included."
+    },
+    {
+      "category": "improved",
+      "title": "The snip menu stays on screen",
+      "detail": "clear of the page navigator."
+    },
+    {
+      "category": "improved",
+      "title": "Rating buttons show the exact number of days",
+      "detail": "\"in 45 days\" instead of \"in 1 month\"."
+    },
+    {
+      "category": "improved",
+      "title": "Due for practice follows the badge",
+      "detail": "due cards come first, snoozed cards last."
+    },
+    {
+      "category": "improved",
+      "title": "Every tag shows in the Whitelist and Exam pickers",
+      "detail": "the list scrolls."
+    },
+    {
+      "category": "improved",
+      "title": "Reset All Data also signs you out",
+      "detail": "it disconnects the web account and leaves the sync circle."
+    },
+    {
+      "category": "improved",
+      "title": "Backups are encrypted",
+      "detail": "the files in your backup folder or cloud can be read only by the app."
+    },
+    {
+      "category": "improved",
+      "title": "The restore list says which device made each backup"
+    },
+    {
+      "category": "improved",
+      "title": "Restore checks the whole backup before it starts",
+      "detail": "a damaged file is refused and nothing is half-restored; damaged documents are left out and counted."
+    },
+    {
+      "category": "improved",
+      "title": "A full disk is reported as a full disk",
+      "detail": "the app says how much space to free."
+    },
+    {
+      "category": "improved",
+      "title": "Redaction pictures stay small enough to sync",
+      "detail": "a card says when a picture is too large to arrive."
+    },
+    {
+      "category": "improved",
+      "title": "Processed marks come over from the web"
+    },
+    {
+      "category": "improved",
+      "title": "Practice settings change only when you change them on the web",
+      "detail": "the import summary names each one it changed."
+    },
+    {
+      "category": "improved",
+      "title": "A web import keeps the schedule of cards you answered in the app"
+    },
+    {
+      "category": "improved",
+      "title": "The import says what it really does",
+      "detail": "files and tags you delete on the web stay; flashcards and notes you delete there move to Archived."
+    },
+    {
+      "category": "improved",
+      "title": "View Source on a clipped page signs the Web Clipper in",
+      "detail": "your clips show on the page."
+    },
+    {
+      "category": "improved",
+      "title": "The \"Cards are due\" notification is gone",
+      "detail": "the daily reminder still says how many cards are waiting."
+    },
+    {
+      "category": "improved",
+      "title": "Get Started button in the header on iPhone and in the sidebar on iPad",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "category": "improved",
+      "title": "Get Started remembers your progress",
+      "platforms": [
+        "windows",
+        "android"
+      ]
+    },
+    {
+      "category": "improved",
+      "title": "Imported PDFs keep their file name",
       "platforms": [
         "macos",
         "ios"
       ]
     },
     {
-      "category": "added",
-      "title": "Backup & Restore",
-      "detail": "save a backup file and restore it on any of your devices; restoring only adds what is missing and never deletes."
-    },
-    {
-      "category": "added",
-      "title": "A new home for the Lab",
-      "detail": "topics, instant board search, sub-boards in a tree and a Recently Visited row."
-    },
-    {
-      "category": "added",
-      "title": "Get started plays short clips",
-      "detail": "each task shows how it is done.",
+      "category": "improved",
+      "title": "Switching between light and dark no longer flickers",
       "platforms": [
-        "windows",
-        "android"
-      ]
-    },
-    {
-      "category": "added",
-      "title": "Make flashcards from a note's text",
-      "detail": "select text and tap the lightbulb.",
-      "platforms": [
-        "windows",
-        "android"
-      ]
-    },
-    {
-      "category": "improved",
-      "title": "The Lab prepares your library only when you turn it on",
-      "detail": "an import never starts it, and preparing shows what got ready and asks before you cancel."
-    },
-    {
-      "category": "improved",
-      "title": "Lab Settings in a new layout",
-      "detail": "colours, text sizes and connection styles follow the design."
-    },
-    {
-      "category": "improved",
-      "title": "Notifications Settings in a new layout"
-    },
-    {
-      "category": "improved",
-      "title": "Big web libraries import smoothly",
-      "detail": "the import checks free space first, keeps the device awake and resumes after a dropped connection."
-    },
-    {
-      "category": "improved",
-      "title": "Library opens in seconds with thousands of documents",
-      "platforms": [
-        "macos"
-      ]
-    },
-    {
-      "category": "improved",
-      "title": "Sharper snips",
-      "detail": "a snip is captured at a higher resolution."
-    },
-    {
-      "category": "improved",
-      "title": "Zooming a PDF keeps the page in view",
-      "detail": "no blank page while it sharpens."
-    },
-    {
-      "category": "improved",
-      "title": "Side panels no longer cover the PDF page",
-      "detail": "the page makes room for thumbnails, comments and the Flashcards or Note panel.",
-      "platforms": [
-        "macos",
-        "ios",
         "windows"
       ]
     },
     {
       "category": "improved",
-      "title": "Dragging a snip frame scrolls the document",
-      "detail": "move it past the edge and the page follows."
-    },
-    {
-      "category": "improved",
-      "title": "Processed documents show in every Library view",
-      "detail": "with a Processed label."
-    },
-    {
-      "category": "improved",
-      "title": "Library search shows the match in every result"
-    },
-    {
-      "category": "improved",
-      "title": "Shift-click selects a range in Manage Tags"
-    },
-    {
-      "category": "improved",
-      "title": "Search All Notes filters stay open while you tick them",
-      "platforms": [
-        "macos",
-        "windows"
-      ]
-    },
-    {
-      "category": "improved",
-      "title": "A topic or board cannot take a name already in use"
-    },
-    {
-      "category": "improved",
-      "title": "Redaction pictures reach your other devices sooner"
-    },
-    {
-      "category": "improved",
-      "title": "A document whose file is on another device keeps the reader's toolbar"
-    },
-    {
-      "category": "improved",
-      "title": "The streak flame and pearl lose their glow"
-    },
-    {
-      "category": "improved",
-      "title": "A much smaller Android app",
-      "detail": "about a third of the previous download.",
-      "platforms": [
-        "android"
-      ]
-    },
-    {
-      "category": "improved",
-      "title": "Local network access says why it is off",
-      "detail": "and what to change.",
+      "title": "Search lists and Notes stay quick with many notes",
       "platforms": [
         "windows"
       ]
     },
     {
       "category": "fixed",
-      "title": "Web sign-in no longer hangs on \"Connecting…\"",
+      "title": "A redaction card keeps its picture after a long edit",
+      "detail": "no more \"Image Not Found\"."
+    },
+    {
+      "category": "fixed",
+      "title": "Web redactions with large pictures import as redactions"
+    },
+    {
+      "category": "fixed",
+      "title": "A web note linked to a deleted document no longer stops the import"
+    },
+    {
+      "category": "fixed",
+      "title": "Double-clicking a word in the Response field selects it"
+    },
+    {
+      "category": "fixed",
+      "title": "Restore from File works on iPhone and iPad",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "category": "fixed",
+      "title": "\"Files missing\" Details shows the whole list",
       "platforms": [
         "windows",
         "android"
@@ -165,15 +252,14 @@
     },
     {
       "category": "fixed",
-      "title": "An answer on a card's reverse side imports onto the reverse side"
+      "title": "A long practice question scrolls to its end",
+      "platforms": [
+        "android"
+      ]
     },
     {
       "category": "fixed",
-      "title": "Devices stop re-sending the same changes after a web import"
-    },
-    {
-      "category": "fixed",
-      "title": "A web import on Android reaches your other devices right away",
+      "title": "The PDF reader opens on tablets with an older Android System WebView",
       "platforms": [
         "android"
       ]
@@ -181,31 +267,31 @@
   ],
   "platforms": {
     "windows-x64": {
-      "url": "https://github.com/SmarterHumans-ai/SmarterHumans-releases/releases/download/1.0.26/SmarterHumans-Setup-1.0.26-x64.exe",
-      "size": 351276136,
-      "sha256": "645fa0ef08d77d165806b8ebc3ccfe8fe2ecb00d8fcc03edf7dbf420c94c18c9",
+      "url": "https://github.com/SmarterHumans-ai/SmarterHumans-releases/releases/download/1.0.27/SmarterHumans-Setup-1.0.27-x64.exe",
+      "size": 353807744,
+      "sha256": "2c1d993e014e50766a6d8ad10868c67477c1da6f16548b42bbcb7c7d2f5196d6",
       "minOs": "10.0.17763"
     },
     "windows-x64-velopack": {
-      "url": "https://github.com/SmarterHumans-ai/SmarterHumans-releases/releases/download/1.0.26/SmarterHumansApp-1.26.0-full.nupkg",
-      "size": 349588933,
-      "sha256": "5e5a34b31681da1f447400cc0a10a3289118c40277fc16e16e862c82d5901a69",
-      "sha1": "02c5ba7be4f9649f484576e564e253e18afcb618",
+      "url": "https://github.com/SmarterHumans-ai/SmarterHumans-releases/releases/download/1.0.27/SmarterHumansApp-1.27.0-full.nupkg",
+      "size": 351973183,
+      "sha256": "1d32d2299d453fc56b7776e3d99028d6b78535bf267474e7941fce337bf231e6",
+      "sha1": "b7274149e8710b26d7ed3e1216d84ae13b366c48",
       "minOs": "10.0.17763",
       "packageId": "SmarterHumansApp",
-      "packageVersion": "1.26.0",
+      "packageVersion": "1.27.0",
       "delta": {
-        "url": "https://github.com/SmarterHumans-ai/SmarterHumans-releases/releases/download/1.0.26/SmarterHumansApp-1.26.0-delta.nupkg",
-        "size": 67749682,
-        "sha256": "1dc351b0aabd76a05c8d0717fa331857a78569b68aee5d706c2be34d78ae576a",
-        "sha1": "291e18c51e28ba8f2e7cdecf2cc31b66718f6f68",
-        "baseVersion": "1.25.0"
+        "url": "https://github.com/SmarterHumans-ai/SmarterHumans-releases/releases/download/1.0.27/SmarterHumansApp-1.27.0-delta.nupkg",
+        "size": 37923810,
+        "sha256": "9529e4e14f877f71b3233ed81aeb3061afe46e58228a2075b196f5282eedcd0c",
+        "sha1": "362bae5018be110b95df0d7f3f0cfcfc84f9e819",
+        "baseVersion": "1.26.0"
       }
     },
     "android": {
-      "url": "https://github.com/SmarterHumans-ai/SmarterHumans-releases/releases/download/1.0.26/SmarterHumans-1.0.26.apk",
-      "size": 316829956,
-      "sha256": "3d241945ff0578457fefdfe15081acb1c7d011c242beb17eeb88c3e8f12e5a0c",
+      "url": "https://github.com/SmarterHumans-ai/SmarterHumans-releases/releases/download/1.0.27/SmarterHumans-1.0.27.apk",
+      "size": 318938363,
+      "sha256": "69af8fb8289a257a570c467e32e372073d94bd404a52b77fd7f92ed9adae4b89",
       "minOs": "30",
       "packageId": "com.smarterhumans.cards.swiftcore.debug"
     }
